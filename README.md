@@ -1,123 +1,70 @@
 # 👋 Hello! I'm Do Xuan Tri
-
-I am a responsible developer, eager to learn and gain experience, with a strong ambition to become a Mobile Developer specializing in Flutter. Alongside my cross-platform expertise, I have practical knowledge of Java Native (Android SDK), as well as solid backend development skills utilizing Node.js and MongoDB. I am committed to finding and implementing the best possible approaches to deliver high-quality, user-centric applications.
-
-## 🎓 Education
-
-**Posts and Telecommunications Institute of Technology (PTIT HCM)**
-* Major in Information Technology (2022 - 2027)
-* GPA: 3.22/4
-
-## 🛠️ Technical Skills
-
-* **Languages:** Dart, Java, JavaScript, Python, C++, SQL
-* **Frameworks & Libraries:** Flutter (Bloc, Provider, GetX), Android SDK, Node.js (Express.js), Retrofit, Dio
-* **Databases:** MongoDB, MySQL, SQLite (Room)
-* **Tools:** Android Studio, VS Code, Firebase, Postman, Docker, Git
-
-## 🚀 Projects
-
-### Movie Ticket Booking Application (3/2026 - 4/2026)
-* **Type:** Personal Project
-* **Technologies:** Flutter (Bloc), Dart, Node.js, Express.js, MongoDB
-* **Description:** A cross-platform mobile application that allows users to browse movies, view showtimes, select seats interactively, and process ticket bookings, supported by an administrative backend.
-* **Responsibilities:**
-  * Developed the mobile frontend using Flutter, ensuring a smooth and responsive interface for seat selection and user workflows.
-  * Architected the MongoDB database schema for movies, showtimes, and booking records to manage concurrent reservations efficiently.
-  * Implemented secure backend endpoints for payment processing and comprehensive admin management tools.
-
-### XT Fashion Store - E-commerce Platform with AI Recommendations (10/2025 - 11/2025)
-* **Type:** Team Project (3 Members)
-* **Technologies:** React.js, Node.js, Express.js, MongoDB, Python (Deep Learning / Collaborative Filtering), JWT
-* **Description:** A comprehensive MERN-stack e-commerce web application featuring product browsing, shopping cart functionality, multi-step checkout, and a dedicated AI-based product recommendation system.
-* **Responsibilities:**
-  * Implemented and optimized RESTful APIs for user authentication, order processing, and inventory management.
-  * Integrated a Python-based AI recommendation service to analyze user behavior and provide personalized product suggestions.
-  * Developed backend services and API integrations for the Admin dashboard to manage products, promotions, user accounts, and system analytics.
-
-### Personal Finance Manager (6/2025 - 7/2025)
-* **Type:** Personal Project
-* **Technologies:** React.js (Vite), Node.js, Express.js, MongoDB, Docker
-* **Description:** A responsive web application designed to help users track personal finances, manage budgets, log transactions, and view visual financial insights.
-* **Responsibilities:**
-  * Developed the backend infrastructure to handle budget tracking, transaction categorization, and automated insight generation.
-  * Dockerized the entire application ecosystem (frontend and backend) using Docker Compose for streamlined deployment and consistent environments.
-  * Secured data access and API endpoints using custom authentication middlewares.
-
-## 📜 Certifications & Activities
-
-* **TOEIC:** 720/990
-* **12/2025:** Participated in AWS Cloud Training 2025, expanding my knowledge of cloud computing.
-* **9/2025:** Competed in the AI contest organized by Posts and Telecommunications Institute of Technology.
-
-## 📫 Connect with Me
-
-* 📧 **Email:** xuantri18112004@gmail.com
-* 💻 **GitHub:** https://github.com/T1-gumayutri
-* 📸 **Linked:** # 👋 Hello! I'm Do Xuan Tri
-
-I am a responsible developer, eager to learn and gain experience, with a strong ambition to become a Mobile Developer specializing in Flutter. Alongside my cross-platform expertise, I have practical knowledge of Java Native (Android SDK), as well as solid backend development skills utilizing Node.js and MongoDB. I am committed to finding and implementing the best possible approaches to deliver high-quality, user-centric applications.
+Result-oriented Software Developer with hands-on experience building full-stack web applications, cross-platform mobile apps, and desktop enterprise solutions. Proficient in React (React 19), Next.js, Vue.js, React Native (Expo), Flutter, Node.js, Laravel, and C#, with strong expertise in relational and NoSQL database design (PostgreSQL, SQL Server, MySQL, MongoDB). Proven track record in developing complex business workflows—including POS, HRM, inventory, and financial accounting systems—alongside building responsive web interfaces and mobile clients integrated with backend APIs. Committed to delivering clean, scalable, and user-centric software solutions.
 
 ## 🎓 Education
-
 **Posts and Telecommunications Institute of Technology (PTIT HCM)**
-* Major in Information Technology (2022 - 2027)
-* GPA: 3.22/4
+- Major in Information Technology (2022 - 2027)
+- GPA: 3.31/4
+
+## 💼 Experience
+**Fullstack Web Developer — Bigapptech Co., Ltd.** (4/2026 - 11/2026)
+- Technologies: Vue.js, Laravel, MariaDB
+- Developed a comprehensive Point-of-Sale (POS) and retail management web platform tailored for business owners.
+- Engineered Human Resource Management (HRM) modules, including roles/positions, payroll calculation, leave management, shift scheduling, and timekeeping.
+- Built multi-dimensional business reporting systems, delivering sales and product performance reports for data-driven decision-making.
+- Implemented core Inventory Management workflows, covering stock-in, supplier returns, stock transfers, and inventory audits.
+
+**Software Developer — An Duc Tax Co., Ltd.** (7/2026 - 11/2026)
+- Technologies: C#, WPF, SQL Server
+- Developed desktop accounting software solutions tailored for tax and financial management workflows.
+- Built core Accounting modules, including voucher management, general ledger, accounts receivable/payable, cash receipts/disbursements, financial reporting, and period-end closing.
+- Implemented Inventory & Costing features, covering stock-in/out/balance tracking, outbound inventory valuation, and production cost calculation.
 
 ## 🛠️ Technical Skills
-
-* **Languages:** Dart, Java, JavaScript, Python, C++, SQL
-* **Frameworks & Libraries:** Flutter (Bloc, Provider, GetX), Android SDK, Node.js (Express.js), Retrofit, Dio
-* **Databases:** MongoDB, MySQL, SQLite (Room)
-* **Tools:** Android Studio, VS Code, Firebase, Postman, Docker, Git
+- **Languages:** TypeScript, JavaScript, HTML, CSS, Python, SQL, Java, Dart, C++, C#
+- **Frameworks & Libraries:** React (React 19), Next.js, Vue.js, React Native (Expo), Flutter, Node.js (Express.js), Laravel
+- **Databases:** PostgreSQL, SQL Server, MongoDB, MySQL, SQLite
+- **Tools:** Android Studio, VS Code, Docker, Postman, Git, MinIO, Firebase
 
 ## 🚀 Projects
+**Reliva - Emergency Response and Disaster Relief Management System** (9/2026 - 11/2026)
+- GitHub: https://github.com/sangvirgo/disaster-relief-management
+- Type: Team Project (3 Members) | Role: Frontend Web & Mobile Developer
+- Technologies: React 19, Expo (React Native), TypeScript, NestJS, PostgreSQL
+- Description: An emergency response and disaster relief management system connecting affected residents, rescue teams, and coordinators across Web and Mobile.
+- Responsibilities:
+  - Built the responsive React 19 web platform supporting GPS/map-based SOS intake, tracking by code, coordinator verification queues, campaign maps, weather layers, and warehouse stock monitoring.
+  - Developed the Expo (React Native) mobile application enabling citizens to send self/proxy SOS requests and relief donations, while empowering rescue teams to accept missions, update field progress, pick team locations on maps, and upload photo/video evidence.
+  - Integrated web and mobile clients with NestJS domain services (Identity, Response, Logistics) using RESTful APIs and role/scope-based access control.
 
-### Movie Ticket Booking Application (3/2026 - 4/2026)
-* **Type:** Personal Project
-* **Technologies:** Flutter (Bloc), Dart, Node.js, Express.js, MongoDB
-* **Description:** A cross-platform mobile application that allows users to browse movies, view showtimes, select seats interactively, and process ticket bookings, supported by an administrative backend.
-* **Responsibilities:**
-  * Developed the mobile frontend using Flutter, ensuring a smooth and responsive interface for seat selection and user workflows.
-  * Architected the MongoDB database schema for movies, showtimes, and booking records to manage concurrent reservations efficiently.
-  * Implemented secure backend endpoints for payment processing and comprehensive admin management tools.
+**C17 Task and Secure Document Platform** (6/2026 - 9/2026)
+- GitHub: https://github.com/sangvirgo/task-doc-microservices
+- Type: Team Project (3 Members) | Role: Frontend Web & Mobile Developer
+- Technologies: Next.js, TypeScript, Flutter, Dart, NestJS, PostgreSQL, RabbitMQ, Redis, MinIO
+- Description: An organizational platform where work is assigned as tasks and access to confidential documents is granted via time-bounded task-derived permissions.
+- Responsibilities:
+  - Developed the Next.js (TypeScript) web application and Flutter (Dart) mobile app for organizational task assignment, lifecycle tracking, child tasks, and review workflows.
+  - Integrated both clients exclusively via the NestJS API Gateway, implementing JWT authentication, refresh token rotation, and time-bounded task-derived document permission grants.
+  - Built user interfaces for secure watermarked document previews, single-use download ticket flows, audit trail tracking, and real-time in-app notifications.
 
-### XT Fashion Store - E-commerce Platform with AI Recommendations (10/2025 - 11/2025)
-* **Type:** Team Project (3 Members)
-* **Technologies:** React.js, Node.js, Express.js, MongoDB, Python (Deep Learning / Collaborative Filtering), JWT
-* **Description:** A comprehensive MERN-stack e-commerce web application featuring product browsing, shopping cart functionality, multi-step checkout, and a dedicated AI-based product recommendation system.
-* **Responsibilities:**
-  * Implemented and optimized RESTful APIs for user authentication, order processing, and inventory management.
-  * Integrated a Python-based AI recommendation service to analyze user behavior and provide personalized product suggestions.
-  * Developed backend services and API integrations for the Admin dashboard to manage products, promotions, user accounts, and system analytics.
-
-### Personal Finance Manager (6/2025 - 7/2025)
-* **Type:** Personal Project
-* **Technologies:** React.js (Vite), Node.js, Express.js, MongoDB, Docker
-* **Description:** A responsive web application designed to help users track personal finances, manage budgets, log transactions, and view visual financial insights.
-* **Responsibilities:**
-  * Developed the backend infrastructure to handle budget tracking, transaction categorization, and automated insight generation.
-  * Dockerized the entire application ecosystem (frontend and backend) using Docker Compose for streamlined deployment and consistent environments.
-  * Secured data access and API endpoints using custom authentication middlewares.
+**XT Fashion Store - E-commerce Platform with AI Recommendations** (10/2025 - 11/2025)
+- Type: Team Project (3 Members)
+- Technologies: React.js, Node.js, Express.js, MongoDB, Python (Deep Learning / Collaborative Filtering), JWT
+- Description: A comprehensive MERN-stack e-commerce web application featuring product browsing, shopping cart functionality, multi-step checkout, and a dedicated AI-based product recommendation system.
+- Responsibilities:
+  - Implemented and optimized RESTful APIs for user authentication, order processing, and inventory management.
+  - Integrated a Python-based AI recommendation service to analyze user behavior and provide personalized product suggestions.
+  - Developed backend services and API integrations for the Admin dashboard to manage products, promotions, user accounts, and system analytics.
 
 ## 📜 Certifications & Activities
-
-* **TOEIC:** 720/990
-* **12/2025:** Participated in AWS Cloud Training 2025, expanding my knowledge of cloud computing.
-* **9/2025:** Competed in the AI contest organized by Posts and Telecommunications Institute of Technology.
+- TOEIC: 720/990
+- 12/2025: Participated in AWS Cloud Training 2025, expanding my knowledge of cloud computing.
+- 9/2025: Competed in the AI contest organized by Posts and Telecommunications Institute of Technology.
 
 ## 📫 Connect with Me
+- 📧 Email: xuantri18112004@gmail.com
+- 💻 GitHub: https://github.com/T1-gumayutri
+- 🔗 LinkedIn: https://www.linkedin.com/in/xu%C3%A2n-tr%C3%AD-%C4%91%E1%BB%97-9b6b05403/
+- 📞 Phone: 0862 160 097
 
-* 📧 **Email:** xuantri18112004@gmail.com
-* 💻 **GitHub:** https://github.com/T1-gumayutri
-* 📸 **Instagram:** https://www.linkedin.com/in/xu%C3%A2n-tr%C3%AD-%C4%91%E1%BB%97-9b6b05403/
-* 📞 **Phone:** 0862 160 097
-
----
-
-> "Code is more than just syntax – it's a reflection of how we think and solve problems."
-* 📞 **Phone:** 0862 160 097
-
----
-
-> "Code is more than just syntax – it's a reflection of how we think and solve problems."
+> *"Code is more than just syntax – it's a reflection of how we think and solve problems."*
